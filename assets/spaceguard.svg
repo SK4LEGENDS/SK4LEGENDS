@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="SpaceGuard: solar wind particles stream from the Sun, Earth's magnetic shield flexes, aurora glows and a satellite orbits">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050816"/><stop offset="1" stop-color="#111a3a"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#f97316"/></linearGradient>
+<radialGradient id="sun" cx=".4" cy=".4" r=".7"><stop offset="0" stop-color="#fef08a"/><stop offset="1" stop-color="#f59e0b"/></radialGradient>
+<radialGradient id="earth" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#1d4ed8"/></radialGradient>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity=".08"/></pattern>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+.t{font-family:"Segoe UI",Helvetica,Arial,sans-serif}
+.m{font-family:Consolas,Menlo,monospace}
+.cme{fill:none;stroke:#fbbf24;stroke-width:2;transform-origin:130px 150px;animation:expand 3.5s ease-out infinite}
+.c2{animation-delay:1.75s}
+@keyframes expand{0%{transform:scale(.4);opacity:.9}100%{transform:scale(2.4);opacity:0}}
+.p{fill:#fde68a;animation:stream 3s linear infinite}
+@keyframes stream{0%{transform:translateX(0);opacity:0}10%{opacity:1}85%{opacity:1}100%{transform:translateX(530px);opacity:0}}
+.shield{fill:none;stroke:#22d3ee;stroke-width:3;stroke-linecap:round;transform-origin:790px 150px;animation:flex 3s ease-in-out infinite}
+.s2{stroke:#818cf8;stroke-width:2;animation-delay:.3s}
+@keyframes flex{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.8)}}
+.aur{fill:#4ade80;filter:url(#glow);animation:aur 2.4s ease-in-out infinite}
+@keyframes aur{0%,100%{opacity:.2}50%{opacity:.9}}
+</style>
+<rect width="900" height="220" rx="16" fill="url(#bg)"/>
+<rect width="900" height="220" rx="16" fill="url(#grid)"/>
+<rect width="8" height="220" fill="url(#ac)"/>
+<text class="t" x="40" y="62" font-size="32" font-weight="700" fill="url(#ac)">SpaceGuard</text>
+<text class="t" x="40" y="90" font-size="15" fill="#93c5fd">NASA DONKI telemetry and space weather, visualised</text>
+<rect x="700" y="26" width="170" height="26" rx="13" fill="#fbbf24" fill-opacity=".15" stroke="#fbbf24" stroke-opacity=".5"/>
+<text class="m" x="785" y="44" text-anchor="middle" font-size="12" fill="#fde68a">SCALA · ASTROPHYSICS</text>
+<circle class="cme" cx="130" cy="150" r="30"/>
+<circle class="cme c2" cx="130" cy="150" r="30"/>
+<circle cx="130" cy="150" r="32" fill="url(#sun)" filter="url(#glow)"/>
+<circle class="p" cx="175" cy="128" r="2.5"/>
+<circle class="p" cx="175" cy="150" r="3" style="animation-delay:.5s"/>
+<circle class="p" cx="175" cy="172" r="2.5" style="animation-delay:1s"/>
+<circle class="p" cx="175" cy="139" r="2" style="animation-delay:1.5s"/>
+<circle class="p" cx="175" cy="162" r="2" style="animation-delay:2s"/>
+<circle class="p" cx="175" cy="150" r="2.5" style="animation-delay:2.5s"/>
+<path class="shield" d="M770,100 Q715,150 770,200"/>
+<path class="shield s2" d="M778,112 Q738,150 778,188"/>
+<ellipse class="aur" cx="790" cy="126" rx="14" ry="4"/>
+<ellipse class="aur" cx="790" cy="174" rx="14" ry="4" style="animation-delay:1.2s"/>
+<circle cx="790" cy="150" r="24" fill="url(#earth)"/>
+<g>
+<rect x="-5" y="-3" width="10" height="6" rx="1" fill="#e2e8f0"/>
+<rect x="-12" y="-1.5" width="6" height="3" fill="#38bdf8"/>
+<rect x="6" y="-1.5" width="6" height="3" fill="#38bdf8"/>
+<animateMotion dur="7s" repeatCount="indefinite" path="M790,104 a46,46 0 1,1 0,92 a46,46 0 1,1 0,-92"/>
+</g>
+<text class="m" x="360" y="208" font-size="12" fill="#a5b4fc">flare → CME → solar wind → geomagnetic storm</text>
+</svg>

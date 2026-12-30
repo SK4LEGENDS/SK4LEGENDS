@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" width="900" height="200" role="img" aria-label="An envelope opens and a letter rises saying: Let's build something together">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#1a1236"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF6700"/><stop offset=".5" stop-color="#f472b6"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
+<linearGradient id="env" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fb923c"/><stop offset="1" stop-color="#ea580c"/></linearGradient>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#fff" fill-opacity=".07"/></pattern>
+<clipPath id="pocket"><rect x="0" y="0" width="900" height="150"/></clipPath>
+</defs>
+<style>
+.flap{transform-box:fill-box;transform-origin:top;animation:flap 7s ease-in-out infinite}
+@keyframes flap{0%,8%{transform:scaleY(1)}20%,85%{transform:scaleY(-1)}95%,100%{transform:scaleY(1)}}
+.letter{animation:rise 7s ease-in-out infinite}
+@keyframes rise{0%,18%{transform:translateY(60px)}32%,80%{transform:translateY(0)}92%,100%{transform:translateY(60px)}}
+.heart{transform-box:fill-box;transform-origin:center;animation:beat 1.2s ease-in-out infinite}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.25)}}
+.spark{animation:tw 2.4s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
+.msg{opacity:0;animation:msg 7s ease-out infinite}
+@keyframes msg{0%,30%{opacity:0;transform:translateX(10px)}40%,85%{opacity:1;transform:translateX(0)}95%,100%{opacity:0}}
+</style>
+<rect width="900" height="200" rx="16" fill="url(#bg)"/>
+<rect width="900" height="200" rx="16" fill="url(#grid)"/>
+<circle class="spark" cx="70" cy="40" r="2" fill="#fde68a"/><circle class="spark" cx="300" cy="30" r="2.5" fill="#f9a8d4" style="animation-delay:.8s"/>
+<circle class="spark" cx="830" cy="44" r="2" fill="#a5b4fc" style="animation-delay:1.6s"/><circle class="spark" cx="620" cy="170" r="2" fill="#fde68a" style="animation-delay:1.2s"/>
+<g clip-path="url(#pocket)">
+<g class="letter"><rect x="110" y="40" width="160" height="100" rx="6" fill="#fff7ed"/>
+<text x="190" y="72" text-anchor="middle" font-family='"Segoe UI",Helvetica,Arial,sans-serif' font-size="13" font-weight="700" fill="#9a3412">Hello!</text>
+<rect x="132" y="84" width="116" height="4" rx="2" fill="#fed7aa"/><rect x="132" y="95" width="96" height="4" rx="2" fill="#fed7aa"/><rect x="132" y="106" width="106" height="4" rx="2" fill="#fed7aa"/></g>
+</g>
+<rect x="100" y="100" width="180" height="80" rx="8" fill="url(#env)"/>
+<path d="M100,104 L190,150 L280,104 L280,180 L100,180 Z" fill="#c2410c" fill-opacity=".55"/>
+<path class="flap" d="M100,100 L190,146 L280,100 Z" fill="#fdba74"/>
+<path class="heart" d="M190,166 c-6,-8 -16,-4 -14,4 c2,6 14,12 14,12 c0,0 12,-6 14,-12 c2,-8 -8,-12 -14,-4 z" fill="#ef4444" transform="translate(0,-20)"/>
+<g class="msg"><text x="340" y="88" font-family='"Segoe UI",Helvetica,Arial,sans-serif' font-size="34" font-weight="800" fill="url(#ac)">Let's build something together.</text>
+<text x="342" y="122" font-family='Consolas,Menlo,monospace' font-size="15" fill="#94a3b8">automation · full-stack · AI · photography</text>
+<text x="342" y="150" font-family='"Segoe UI",Helvetica,Arial,sans-serif' font-size="14" fill="#cbd5e1">Pick a channel below ↓</text></g>
+</svg>

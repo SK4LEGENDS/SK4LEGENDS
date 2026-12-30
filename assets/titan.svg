@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="T.I.T.A.N: timetable grid fills in with no conflicts">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071a12"/><stop offset="1" stop-color="#0d2b1e"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#a3e635"/></linearGradient>
+<linearGradient id="cO" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fb923c"/><stop offset="1" stop-color="#f97316"/></linearGradient>
+<linearGradient id="cB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
+<linearGradient id="cG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4ade80"/><stop offset="1" stop-color="#16a34a"/></linearGradient>
+<linearGradient id="cP" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c084fc"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity=".08"/></pattern>
+</defs>
+<style>
+.t{font-family:"Segoe UI",Helvetica,Arial,sans-serif}
+.m{font-family:Consolas,Menlo,monospace}
+.cell{opacity:.15;animation:fill 6s ease-in-out infinite}
+@keyframes fill{0%{opacity:.15}12%,88%{opacity:1}100%{opacity:.15}}
+.ok{font-size:26px;font-weight:700;fill:#4ade80;animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+</style>
+<rect width="900" height="220" rx="16" fill="url(#bg)"/>
+<rect width="900" height="220" rx="16" fill="url(#grid)"/>
+<rect width="8" height="220" fill="url(#ac)"/>
+<text class="t" x="40" y="62" font-size="32" font-weight="700" fill="url(#ac)">T.I.T.A.N</text>
+<text class="t" x="40" y="90" font-size="15" fill="#86efac">Conflict-free timetables from an agentic negotiator</text>
+<rect x="700" y="26" width="170" height="26" rx="13" fill="#34d399" fill-opacity=".15" stroke="#34d399" stroke-opacity=".5"/>
+<text class="m" x="785" y="44" text-anchor="middle" font-size="12" fill="#a7f3d0">LLM · SCHEDULING</text>
+<rect class="cell" x="60" y="105" width="70" height="24" rx="6" fill="url(#cO)" style="animation-delay:0s"/>
+<rect class="cell" x="140" y="105" width="70" height="24" rx="6" fill="url(#cB)" style="animation-delay:.3s"/>
+<rect class="cell" x="220" y="105" width="70" height="24" rx="6" fill="url(#cG)" style="animation-delay:.6s"/>
+<rect class="cell" x="300" y="105" width="70" height="24" rx="6" fill="url(#cP)" style="animation-delay:.9s"/>
+<rect class="cell" x="380" y="105" width="70" height="24" rx="6" fill="url(#cO)" style="animation-delay:1.2s"/>
+<rect class="cell" x="60" y="137" width="70" height="24" rx="6" fill="url(#cG)" style="animation-delay:1.5s"/>
+<rect class="cell" x="140" y="137" width="70" height="24" rx="6" fill="url(#cP)" style="animation-delay:1.8s"/>
+<rect class="cell" x="220" y="137" width="70" height="24" rx="6" fill="url(#cO)" style="animation-delay:2.1s"/>
+<rect class="cell" x="300" y="137" width="70" height="24" rx="6" fill="url(#cB)" style="animation-delay:2.4s"/>
+<rect class="cell" x="380" y="137" width="70" height="24" rx="6" fill="url(#cG)" style="animation-delay:2.7s"/>
+<rect class="cell" x="60" y="169" width="70" height="24" rx="6" fill="url(#cB)" style="animation-delay:3s"/>
+<rect class="cell" x="140" y="169" width="70" height="24" rx="6" fill="url(#cP)" style="animation-delay:3.3s"/>
+<rect class="cell" x="220" y="169" width="70" height="24" rx="6" fill="url(#cO)" style="animation-delay:3.6s"/>
+<rect class="cell" x="300" y="169" width="70" height="24" rx="6" fill="url(#cG)" style="animation-delay:3.9s"/>
+<rect class="cell" x="380" y="169" width="70" height="24" rx="6" fill="url(#cB)" style="animation-delay:4.2s"/>
+<text class="t ok" x="520" y="130">0 conflicts</text>
+<text class="t" x="520" y="160" font-size="14" fill="#94a3b8">Faculty busy-map checked for every slot</text>
+<text class="t" x="520" y="182" font-size="14" fill="#94a3b8">Workloads balanced across sections</text>
+</svg>

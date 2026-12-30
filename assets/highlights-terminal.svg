@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" aria-label="Terminal showing a git log of achievements typed line by line">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#151b33"/></linearGradient>
+<linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1e2540"/><stop offset="1" stop-color="#262f52"/></linearGradient>
+<clipPath id="c0"><rect x="30" y="86" height="26" width="0"><animate attributeName="width" dur="16.0s" repeatCount="indefinite" keyTimes="0;0.0500;0.1188;0.9125;1" values="0;0;840;840;0"/></rect></clipPath>
+<clipPath id="c1"><rect x="30" y="116" height="26" width="0"><animate attributeName="width" dur="16.0s" repeatCount="indefinite" keyTimes="0;0.1375;0.2063;0.9125;1" values="0;0;840;840;0"/></rect></clipPath>
+<clipPath id="c2"><rect x="30" y="146" height="26" width="0"><animate attributeName="width" dur="16.0s" repeatCount="indefinite" keyTimes="0;0.2250;0.2937;0.9125;1" values="0;0;840;840;0"/></rect></clipPath>
+<clipPath id="c3"><rect x="30" y="176" height="26" width="0"><animate attributeName="width" dur="16.0s" repeatCount="indefinite" keyTimes="0;0.3125;0.3812;0.9125;1" values="0;0;840;840;0"/></rect></clipPath>
+<clipPath id="c4"><rect x="30" y="206" height="26" width="0"><animate attributeName="width" dur="16.0s" repeatCount="indefinite" keyTimes="0;0.4000;0.4688;0.9125;1" values="0;0;840;840;0"/></rect></clipPath>
+<clipPath id="c5"><rect x="30" y="236" height="26" width="0"><animate attributeName="width" dur="16.0s" repeatCount="indefinite" keyTimes="0;0.4875;0.5563;0.9125;1" values="0;0;840;840;0"/></rect></clipPath>
+<clipPath id="c6"><rect x="30" y="266" height="26" width="0"><animate attributeName="width" dur="16.0s" repeatCount="indefinite" keyTimes="0;0.5750;0.6437;0.9125;1" values="0;0;840;840;0"/></rect></clipPath>
+
+</defs>
+<style>
+.cur{animation:b 1s steps(2,start) infinite}
+@keyframes b{to{visibility:hidden}}
+</style>
+<rect width="900" height="340" rx="14" fill="url(#bg)" stroke="#2b3560"/>
+<path d="M0,14 a14,14 0 0 1 14,-14 h872 a14,14 0 0 1 14,14 v24 h-900 z" fill="url(#bar)"/>
+<circle cx="24" cy="19" r="6" fill="#ff5f57"/><circle cx="44" cy="19" r="6" fill="#febc2e"/><circle cx="64" cy="19" r="6" fill="#28c840"/>
+<text x="450" y="24" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="13" fill="#94a3b8">kailash@journey: ~/highlights</text>
+<text x="40" y="70" font-family="Consolas,Menlo,monospace" font-size="15"><tspan fill="#4ade80">➜</tspan><tspan fill="#38bdf8" dx="8">~/highlights</tspan><tspan fill="#e2e8f0" dx="8">git log --oneline --achievements</tspan></text>
+<g clip-path="url(#c0)"><text x="40" y="104" font-family="Consolas,Menlo,monospace" font-size="15"><tspan fill="#facc15">3f9a1c</tspan><tspan fill="#38bdf8" font-weight="700" dx="12">outreach(rpa):</tspan><tspan fill="#e2e8f0" dx="8">taught UiPath RPA to 12th-grade students</tspan></text></g><g clip-path="url(#c1)"><text x="40" y="134" font-family="Consolas,Menlo,monospace" font-size="15"><tspan fill="#facc15">8b2e47</tspan><tspan fill="#f472b6" font-weight="700" dx="12">award(service):</tspan><tspan fill="#e2e8f0" dx="8">Chairman's Volunteer Certificate, RPA Society</tspan></text></g><g clip-path="url(#c2)"><text x="40" y="164" font-family="Consolas,Menlo,monospace" font-size="15"><tspan fill="#facc15">c4d9e0</tspan><tspan fill="#facc15" font-weight="700" dx="12">win(hackathon):</tspan><tspan fill="#e2e8f0" dx="8">2nd place at Hack-A-Bot 2024</tspan></text></g><g clip-path="url(#c3)"><text x="40" y="194" font-family="Consolas,Menlo,monospace" font-size="15"><tspan fill="#facc15">1a7f3b</tspan><tspan fill="#a78bfa" font-weight="700" dx="12">career(virtusa):</tspan><tspan fill="#e2e8f0" dx="8">started as Associate Intern at Virtusa</tspan></text></g><g clip-path="url(#c4)"><text x="40" y="224" font-family="Consolas,Menlo,monospace" font-size="15"><tspan fill="#facc15">e6c2d8</tspan><tspan fill="#34d399" font-weight="700" dx="12">lead(summit):</tspan><tspan fill="#e2e8f0" dx="8">core team, Student Developers Summit 2025</tspan></text></g><g clip-path="url(#c5)"><text x="40" y="254" font-family="Consolas,Menlo,monospace" font-size="15"><tspan fill="#facc15">9d0b5f</tspan><tspan fill="#fb923c" font-weight="700" dx="12">ops(cybertrix):</tspan><tspan fill="#e2e8f0" dx="8">Operations Director, 1000+ participants</tspan></text></g><g clip-path="url(#c6)"><text x="40" y="284" font-family="Consolas,Menlo,monospace" font-size="15"><tspan fill="#facc15">5f8a21</tspan><tspan fill="#2dd4bf" font-weight="700" dx="12">org(global):</tspan><tspan fill="#e2e8f0" dx="8">Secretary, UK-India Planetary Resilience workshop</tspan></text></g>
+<text x="40" y="322" font-family="Consolas,Menlo,monospace" font-size="15"><tspan fill="#4ade80">➜</tspan><tspan fill="#38bdf8" dx="8">~/highlights</tspan></text>
+<rect class="cur" x="160" y="309" width="9" height="17" fill="#e2e8f0"/>
+</svg>

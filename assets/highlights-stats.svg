@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 100" width="900" height="100" role="img" aria-label="7 highlights, 1000+ participants led, 2nd place at Hack-A-Bot 2024, workshop across 2 countries">
+<style>
+.s{opacity:0;transform-box:fill-box;transform-origin:center;animation:in 8s ease-out infinite}
+@keyframes in{0%{opacity:0;transform:translateY(10px)}8%,90%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+</style>
+<g class="s" style="animation-delay:0.0s"><rect x="20" y="10" width="200" height="80" rx="12" fill="#11172b" stroke="#38bdf8" stroke-opacity=".45"/>
+<text x="120" y="50" text-anchor="middle" font-family='"Segoe UI",Helvetica,Arial,sans-serif' font-size="28" font-weight="800" fill="#38bdf8">7</text>
+<text x="120" y="74" text-anchor="middle" font-family='"Segoe UI",Helvetica,Arial,sans-serif' font-size="13" fill="#94a3b8">highlights</text></g><g class="s" style="animation-delay:0.5s"><rect x="240" y="10" width="200" height="80" rx="12" fill="#11172b" stroke="#fb923c" stroke-opacity=".45"/>
+<text x="340" y="50" text-anchor="middle" font-family='"Segoe UI",Helvetica,Arial,sans-serif' font-size="28" font-weight="800" fill="#fb923c">1000+</text>
+<text x="340" y="74" text-anchor="middle" font-family='"Segoe UI",Helvetica,Arial,sans-serif' font-size="13" fill="#94a3b8">participants led</text></g><g class="s" style="animation-delay:1.0s"><rect x="460" y="10" width="200" height="80" rx="12" fill="#11172b" stroke="#facc15" stroke-opacity=".45"/>
+<text x="560" y="50" text-anchor="middle" font-family='"Segoe UI",Helvetica,Arial,sans-serif' font-size="28" font-weight="800" fill="#facc15">2nd</text>
+<text x="560" y="74" text-anchor="middle" font-family='"Segoe UI",Helvetica,Arial,sans-serif' font-size="13" fill="#94a3b8">Hack-A-Bot 2024</text></g><g class="s" style="animation-delay:1.5s"><rect x="680" y="10" width="200" height="80" rx="12" fill="#11172b" stroke="#34d399" stroke-opacity=".45"/>
+<text x="780" y="50" text-anchor="middle" font-family='"Segoe UI",Helvetica,Arial,sans-serif' font-size="28" font-weight="800" fill="#34d399">2</text>
+<text x="780" y="74" text-anchor="middle" font-family='"Segoe UI",Helvetica,Arial,sans-serif' font-size="13" fill="#94a3b8">countries, one workshop</text></g>
+</svg>
