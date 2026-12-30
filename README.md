@@ -29,43 +29,19 @@ From building intelligent RPA solutions and full-stack applications to exploring
 ---
  
 ## 📌 Featured Projects
- 
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=FF6700&center=true&vCenter=true&width=700&lines=Smart_Eye+%E2%80%94+AI+Eye+Care;SmartFleet+%E2%80%94+UiPath+Fleet+Agent;H.Y.D.R.A+%E2%80%94+Excel+%E2%86%94+Supabase+Sync;AURA+%E2%80%94+Privacy-First+RAG" alt="Featured projects" />
+</p>
+
 <table>
 <tr>
-<td width="50%" valign="top">
- 
-#### 👁️ [Smart_Eye](https://github.com/sk4legends/Smart_Eye) `BETA`
-AI-powered Smart Eye Care system with dual-model ensemble diagnostics, clinical dashboards, and a **RAG-powered medical assistant**.
- 
-**Tech:** React · TypeScript · Python · Deep Learning · Next.js · Medical Imaging
- 
-</td>
-<td width="50%" valign="top">
- 
-#### 🚚 [SmartFleet-Automation](https://github.com/sk4legends/SmartFleet-Automation) `FINISHED`
-Intelligent **UiPath automation agent** that assigns drivers and vehicles based on route, traffic, weather, and database insights for real-time fleet optimization.
- 
-**Tech:** UiPath · Automation · Databases · Decision Logic
- 
-</td>
+<td width="50%"><a href="https://github.com/sk4legends/Smart_Eye"><img src="https://github-readme-stats.vercel.app/api/pin/?username=sk4legends&repo=Smart_Eye&theme=radical&hide_border=true" alt="Smart_Eye" /></a></td>
+<td width="50%"><a href="https://github.com/sk4legends/SmartFleet-Automation"><img src="https://github-readme-stats.vercel.app/api/pin/?username=sk4legends&repo=SmartFleet-Automation&theme=radical&hide_border=true" alt="SmartFleet-Automation" /></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
- 
-#### 🔁 [H.Y.D.R.A – Hybrid Data Router & Adapter](https://github.com/sk4legends/H.Y.D.R.A-Hybrid-Data-Router-Adapter) `FINISHED`
-Bi-directional data migration system between **Excel and Supabase**, powered by UiPath automation workflows with seamless structured data synchronization.
- 
-**Tech:** UiPath · Supabase · Data Migration · Automation
- 
-</td>
-<td width="50%" valign="top">
- 
-#### 🧠 [AURA – Advanced User Research AI](https://github.com/sk4legends/AURA-Advanced-User-Research-AI) `IN PROGRESS`
-Privacy-first **RAG platform** that converts documents and URLs into a secure, searchable knowledge base using **local LLMs**, citations, and professional-grade visualizations.
- 
-**Tech:** RAG · Local LLM · Privacy-First AI · Knowledge Systems
- 
-</td>
+<td width="50%"><a href="https://github.com/sk4legends/H.Y.D.R.A-Hybrid-Data-Router-Adapter"><img src="https://github-readme-stats.vercel.app/api/pin/?username=sk4legends&repo=H.Y.D.R.A-Hybrid-Data-Router-Adapter&theme=radical&hide_border=true" alt="H.Y.D.R.A" /></a></td>
+<td width="50%"><a href="https://github.com/sk4legends/AURA-Advanced-User-Research-AI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=sk4legends&repo=AURA-Advanced-User-Research-AI&theme=radical&hide_border=true" alt="AURA" /></a></td>
 </tr>
 </table>
  
