@@ -1,133 +1,86 @@
 <!-- GitHub Profile README for Kailash Selvarajan -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Kailash%20Selvarajan&fontSize=42&fontAlignY=38&desc=Automation%20%7C%20Full-Stack%20%7C%20AI%20%7C%20Photography&descAlignY=60&descAlign=50" alt="Header" />
+  <img src="assets/header.svg" alt="Kailash Selvarajan: Automation Developer, Full-Stack, AI/ML, Photography" width="900" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF6700&center=true&vCenter=true&width=600&lines=UiPath+Automation+Developer;Power+Automate+Learner;Full-Stack+%2B+AI+Builder;Nature+Photographer" alt="Typing SVG" />
+  <img src="https://img.shields.io/badge/M.Tech-AI%2FML-38bdf8?style=flat-square&labelColor=0b1226" alt="M.Tech AI/ML" />
+  <img src="https://img.shields.io/badge/Focus-Automation_%2B_AI-7ee787?style=flat-square&labelColor=0b1226" alt="Focus: Automation + AI" />
+  <img src="https://img.shields.io/badge/Mindset-Build_·_Automate_·_Capture-a5b4fc?style=flat-square&labelColor=0b1226" alt="Mindset: Build, Automate, Capture" />
 </p>
 
 <p align="center">
-  <a href="https://sk4legends.github.io/The_K_Folio"><img src="https://img.shields.io/badge/View_My_Portfolio-FF6700?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/kailashselvarajan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/sk4.legends"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.linkedin.com/in/kailashselvarajan"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0b1226" alt="LinkedIn" /></a>
+  <a href="https://github.com/SK4LEGENDS?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-38bdf8?style=flat-square&logo=github&logoColor=white&labelColor=0b1226" alt="GitHub repositories" /></a>
+  <a href="mailto:kailashselvarajan@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white&labelColor=0b1226" alt="Email" /></a>
+  <a href="https://sk4legends.github.io/The_K_Folio"><img src="https://img.shields.io/badge/Portfolio-Visit-fbbf24?style=flat-square&logo=githubpages&logoColor=white&labelColor=0b1226" alt="Portfolio" /></a>
+  <a href="https://www.instagram.com/sk4.legends"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white&labelColor=0b1226" alt="Instagram" /></a>
 </p>
 
 ---
 
-### ✨ Welcome to My GitHub Universe!
+### 🌌 Welcome to My GitHub Universe!
 
 Welcome to my little corner of the digital world, where **automation meets creativity**.
 From building intelligent RPA solutions and full-stack applications to exploring AI-driven systems and capturing moments of calm through a Nikon lens, I bring **precision, curiosity, and heart** into everything I create.
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sk4legends&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sk4legends&layout=compact&theme=radical&hide_border=true" alt="Top Languages" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sk4legends&show_icons=true&hide_border=true&bg_color=0b1226&title_color=7ee787&icon_color=38bdf8&text_color=e6edf3" alt="GitHub Stats" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sk4legends&layout=compact&hide_border=true&bg_color=0b1226&title_color=7ee787&icon_color=38bdf8&text_color=e6edf3" alt="Top Languages" height="170" />
 </p>
 
 ---
 
-## 📌 Featured Projects
+## 🚀 Featured Missions
 
 <p align="center">
-  <a href="https://github.com/SK4LEGENDS/StoneSink"><img src="assets/stonesink.svg" alt="StoneSink animation" width="860" /></a>
+  <a href="https://github.com/SK4LEGENDS/CGSO-RAG"><img src="assets/cart-cgso-rag.svg" alt="CGSO-RAG" width="100%" /></a>
 </p>
-
-**[StoneSink](https://github.com/SK4LEGENDS/StoneSink)**: a generative deep learning model that forecasts ten years of carbon removal from a few years of sparse field measurements.
-**Tech:** Python · Flow Matching · PHREEQC · Transformer/GRU · React
 
 <p align="center">
-  <a href="https://github.com/SK4LEGENDS/CGSO-RAG"><img src="assets/cgso-rag.svg" alt="CGSO-RAG animation" width="860" /></a>
+  <a href="https://github.com/SK4LEGENDS/StoneSink"><img src="assets/cart-stonesink.svg" alt="StoneSink" width="100%" /></a>
 </p>
 
-**[CGSO-RAG](https://github.com/SK4LEGENDS/CGSO-RAG)**: confidence-guided RAG that scores every draft answer, then decides to accept, re-retrieve, verify, or regenerate. Runs fully on a laptop.
-**Tech:** FastAPI · Next.js · llama.cpp · LanceDB · Docling · Qwen
+### 🛰️ More Missions
 
 <p align="center">
-  <a href="https://github.com/SK4LEGENDS/SpaceGuard"><img src="assets/spaceguard.svg" alt="SpaceGuard animation" width="860" /></a>
+  <a href="https://github.com/SK4LEGENDS/SpaceGuard"><img src="assets/cart-spaceguard.svg" alt="SpaceGuard" width="49%" /></a>
+  <a href="https://github.com/SK4LEGENDS/DOME"><img src="assets/cart-dome.svg" alt="DOME" width="49%" /></a>
 </p>
-
-**[SpaceGuard](https://github.com/SK4LEGENDS/SpaceGuard)**: space weather dashboard over NASA DONKI telemetry, with an AI assistant (ORBIT) for exploring events.
-**Tech:** Scala 3 · React · Apache ECharts · SQLite · OpenRouter
 
 <p align="center">
-  <a href="https://github.com/SK4LEGENDS/DOME"><img src="assets/dome.svg" alt="DOME animation" width="860" /></a>
+  <a href="https://github.com/SK4LEGENDS/DocIntelligence"><img src="assets/cart-docintelligence.svg" alt="DocIntelligence" width="49%" /></a>
+  <a href="https://github.com/SK4LEGENDS/T.I.T.A.N"><img src="assets/cart-titan.svg" alt="T.I.T.A.N" width="49%" /></a>
 </p>
-
-**[DOME](https://github.com/SK4LEGENDS/DOME)**: data-center monitoring that forecasts rack thermal stress two hours ahead and flags anomalies such as CRAC failures.
-**Tech:** React · FastAPI · XGBoost · Isolation Forest · OpenRouter
 
 <p align="center">
-  <a href="https://github.com/SK4LEGENDS/DocIntelligence"><img src="assets/docintelligence.svg" alt="DocIntelligence animation" width="860" /></a>
+  <a href="https://github.com/SK4LEGENDS/A.R.M.O.R"><img src="assets/cart-armor.svg" alt="A.R.M.O.R" width="49%" /></a>
+  <a href="https://github.com/SK4LEGENDS/SmartFleet-Automation"><img src="assets/cart-smartfleet.svg" alt="SmartFleet-Automation" width="49%" /></a>
 </p>
 
-**[DocIntelligence](https://github.com/SK4LEGENDS/DocIntelligence)**: hybrid RAG chatbot for PDFs up to 1,000 pages, with exact page citations.
-**Tech:** FastAPI · LangGraph · Qdrant · SQLite FTS5 · Ollama
-
-<p align="center">
-  <a href="https://github.com/SK4LEGENDS/T.I.T.A.N"><img src="assets/titan.svg" alt="T.I.T.A.N animation" width="860" /></a>
-</p>
-
-**[T.I.T.A.N](https://github.com/SK4LEGENDS/T.I.T.A.N)**: AI timetable generator that avoids faculty clashes and balances teacher workloads.
-**Tech:** React · FastAPI · PydanticAI · Groq (Llama 3.3 70B)
-
-<p align="center">
-  <a href="https://github.com/SK4LEGENDS/A.R.M.O.R"><img src="assets/armor.svg" alt="A.R.M.O.R animation" width="860" /></a>
-</p>
-
-**[A.R.M.O.R](https://github.com/SK4LEGENDS/A.R.M.O.R)**: 100% offline, air-gapped RAG assistant for private PDFs and Word documents.
-**Tech:** React · FastAPI · Ollama · LangChain · FAISS
-
-<p align="center">
-  <a href="https://github.com/SK4LEGENDS/SmartFleet-Automation"><img src="assets/smartfleet.svg" alt="SmartFleet-Automation animation" width="860" /></a>
-</p>
-
-**[SmartFleet-Automation](https://github.com/SK4LEGENDS/SmartFleet-Automation)**: UiPath agent that assigns drivers and vehicles from route, weather, and traffic data.
-**Tech:** UiPath · Integration Service · Decision Logic
+<p align="center"><sub>Click any mission card to open its repo.</sub></p>
 
 ---
 
-### 🚀 Tech Stack
-
-**Languages & Frameworks**
+### ☀️ Tech Stack: My Solar System
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,scala,js,ts,react,nextjs,vite,tailwind,html,css,fastapi,nodejs&theme=dark" alt="Languages and frameworks" />
+  <img src="assets/tech-orbit.svg" alt="Tech stack as a solar system: AI and LLM satellites, backend, data, frontend, automation and tools planets orbiting a sun" width="900" />
 </p>
 
-**Data, ML & Tools**
+<details>
+<summary><b>See the full list</b></summary>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=pytorch,sklearn,sqlite,mongodb,firebase,supabase,git,github,vscode&theme=dark" alt="Data, ML and tools" />
-</p>
+- **AI & Automation:** Claude · Ollama · NVIDIA · Hugging Face · LangChain · UiPath · Power Automate
+- **Backend & Data:** Python · Scala · FastAPI · Node.js · PyTorch · scikit-learn · SQLite · MongoDB · Firebase · Supabase
+- **Frontend & Tools:** React · Next.js · TypeScript · JavaScript · Vite · Tailwind CSS · HTML5 · CSS · Git · GitHub · VS Code
 
-**AI & LLMs**
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
-  <img src="https://img.shields.io/badge/NVIDIA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA" />
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-</p>
-
-**Automation**
-
-<p align="center">
-  <img src="https://api.iconify.design/thesvg-color/uipath.svg?height=48" height="48" alt="UiPath" title="UiPath" />
-  &nbsp;&nbsp;
-  <img src="https://api.iconify.design/selfhst/microsoft-power-automate.svg?height=48" height="48" alt="Power Automate" title="Power Automate" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/UiPath-FA4616?style=for-the-badge&logo=uipath&logoColor=white" alt="UiPath" />
-  <img src="https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge" alt="Power Automate" />
-</p>
+</details>
 
 ---
 
-### 🏅 Certifications & Badges
+### 🏅 Certifications
 
 <p align="center">
   <img src="https://img.shields.io/badge/UiPath-Associate%20Developer%20Certified-FF512F?style=flat-square&logo=uipath&logoColor=white" alt="UiPath Associate Developer Certified" />
@@ -141,39 +94,27 @@ From building intelligent RPA solutions and full-stack applications to exploring
 
 ---
 
-### 📚 Blog Posts & Journal Highlights
+### 📡 Mission Log: Blog Posts & Highlights
 
 <p align="center">
-  <img src="assets/highlights-stats.svg" alt="7 highlights, 1000+ participants led, 2nd place at Hack-A-Bot 2024, workshop across 2 countries" width="860" />
-</p>
-
-<p align="center">
-  <img src="assets/highlights-terminal.svg" alt="git log of achievements" width="860" />
+  <img src="assets/highlights-stats.svg" alt="7 mission logs, 1000+ crew led, 2nd place at Hack-A-Bot 2024, workshop across 2 countries" width="860" />
 </p>
 
 <p align="center"><b>Read the full posts on LinkedIn ↓</b></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/posts/kailashselvarajan_automation-uipath-automation-activity-7199775387088805889"><img src="https://img.shields.io/badge/3f9a1c-RPA_Outreach-38bdf8?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1020" alt="Read: RPA Outreach" /></a>
-  <a href="https://www.linkedin.com/posts/kailashselvarajan_volunteering-gratitude-leadership-activity-7293976249473843200"><img src="https://img.shields.io/badge/8b2e47-Volunteer_Award-f472b6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1020" alt="Read: Volunteer Award" /></a>
-  <a href="https://www.linkedin.com/posts/kailashselvarajan_hackabot2024-innovation-teamwork-activity-7293980173509476353"><img src="https://img.shields.io/badge/c4d9e0-Hack--A--Bot_2024-facc15?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1020" alt="Read: Hack-A-Bot 2024" /></a>
-  <a href="https://www.linkedin.com/posts/kailashselvarajan_throwback-virtusa-associateintern-activity-7334589200912064512"><img src="https://img.shields.io/badge/1a7f3b-Virtusa_Internship-a78bfa?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1020" alt="Read: Virtusa Internship" /></a>
-  <a href="https://www.linkedin.com/posts/kailashselvarajan_studentdeveloperssummit2025-chennaievents-activity-7359973183870947328"><img src="https://img.shields.io/badge/e6c2d8-SDS_2025-34d399?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1020" alt="Read: SDS 2025" /></a>
-  <a href="https://www.linkedin.com/posts/kaviraj-r-922895342_cybertrix2025-cse-techsymposium-ugcPost-7373727410472644608"><img src="https://img.shields.io/badge/9d0b5f-Cybertrix_2K25-fb923c?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1020" alt="Read: Cybertrix 2K25" /></a>
-  <a href="https://www.linkedin.com/posts/gunapriya-r-006b09259_planetaryresilience-sustainability-energy-ugcPost-7388962119318302720"><img src="https://img.shields.io/badge/5f8a21-Planetary_Resilience-2dd4bf?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1020" alt="Read: Planetary Resilience" /></a>
+  <a href="https://www.linkedin.com/posts/kailashselvarajan_automation-uipath-automation-activity-7199775387088805889"><img src="https://img.shields.io/badge/READ-RPA_Outreach-38bdf8?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1020" alt="Read: RPA Outreach" /></a>
+  <a href="https://www.linkedin.com/posts/kailashselvarajan_volunteering-gratitude-leadership-activity-7293976249473843200"><img src="https://img.shields.io/badge/READ-Volunteer_Award-f472b6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1020" alt="Read: Volunteer Award" /></a>
+  <a href="https://www.linkedin.com/posts/kailashselvarajan_hackabot2024-innovation-teamwork-activity-7293980173509476353"><img src="https://img.shields.io/badge/READ-Hack--A--Bot_2024-facc15?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1020" alt="Read: Hack-A-Bot 2024" /></a>
+  <a href="https://www.linkedin.com/posts/kailashselvarajan_throwback-virtusa-associateintern-activity-7334589200912064512"><img src="https://img.shields.io/badge/READ-Virtusa_Internship-a78bfa?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1020" alt="Read: Virtusa Internship" /></a>
+  <a href="https://www.linkedin.com/posts/kailashselvarajan_studentdeveloperssummit2025-chennaievents-activity-7359973183870947328"><img src="https://img.shields.io/badge/READ-SDS_2025-34d399?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1020" alt="Read: SDS 2025" /></a>
+  <a href="https://www.linkedin.com/posts/kaviraj-r-922895342_cybertrix2025-cse-techsymposium-ugcPost-7373727410472644608"><img src="https://img.shields.io/badge/READ-Cybertrix_2K25-fb923c?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1020" alt="Read: Cybertrix 2K25" /></a>
+  <a href="https://www.linkedin.com/posts/gunapriya-r-006b09259_planetaryresilience-sustainability-energy-ugcPost-7388962119318302720"><img src="https://img.shields.io/badge/READ-Planetary_Resilience-2dd4bf?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1020" alt="Read: Planetary Resilience" /></a>
 </p>
 
 ---
 
-### 🤝 Leadership & Community
-
-<p align="center">
-  <img src="assets/leadership-achievements.svg" alt="Leadership roles: IEEE Computer Society Student Treasurer, College Media Team Production Engineer and Media Team Lead, PEP-PRA Student Support Specialist, Cybertrix 2K25 Operations Director, Planetary Resilience Workshop Secretary, UiPath Community contributor" width="860" />
-</p>
-
----
-
-### 🧠 Fun Facts About Me
+### 🪐 Fun Facts About Me
 
 - 🧘 I find peace in silence and clouds, and I love capturing fleeting moments
 - 🎨 I believe **automation is an art**, not just engineering
@@ -181,10 +122,10 @@ From building intelligent RPA solutions and full-stack applications to exploring
 
 ---
 
-### 📫 How to Reach Me
+### 📫 Open a Channel
 
 <p align="center">
-  <img src="assets/contact-banner.svg" alt="Let's build something together" width="860" />
+  <img src="assets/contact-banner.svg" alt="Open a channel" width="860" />
 </p>
 
 <p align="center">
@@ -196,7 +137,7 @@ From building intelligent RPA solutions and full-stack applications to exploring
 
 ---
 
-### 🎵 Vibes While Coding
+### 🎧 Vibes While Coding
 
 > "Coding is like composing music: patterns, rhythms, and a bit of chaos." 🎶
 
@@ -207,7 +148,5 @@ From building intelligent RPA solutions and full-stack applications to exploring
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" alt="Footer" />
+  <img src="assets/footer.svg" alt="An astronaut on the Moon photographs Earth. Thanks for stopping by." width="900" />
 </p>
-
-<p align="center">Crafted with ❤️, automation, and Nikon precision.</p>
